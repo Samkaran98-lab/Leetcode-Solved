@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Samkaran98-lab/Leetcode-Solved/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Samkaran98-lab/Leetcode-Solved/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Samkaran98-lab/Leetcode-Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/Samkaran98-lab/Leetcode-Solved/tree/master/0128-longest-consecutive-sequence) |
 ## Hash Table
 |  |
@@ -34,6 +35,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Samkaran98-lab/Leetcode-Solved/tree/master/0011-container-with-most-water) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Samkaran98-lab/Leetcode-Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## Greedy
 |  |
 | ------- |
